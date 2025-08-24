@@ -1,0 +1,83 @@
+[
+    {
+        "name": "Ущелье Ыссык-Ата",
+        "duration": "1 день",
+        "price": "2 500 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/50/5b/d2/photo2jpg.jpg?w=1400&h=-1&s=1",
+        "date": "2025-03-25",
+        "like": "not like",
+        "rating": 4.5
+    },
+    {
+        "name": "Ущелье Чункурчак",
+        "duration": "3 дня",
+        "price": "2 000 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/51/29/2f/chon-kurchak-gorge.jpg?w=1400&h=-1&s=1",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.6
+    },
+    {
+        "name": "Горнолыжная база Кашка-Суу",
+        "duration": "1 дней",
+        "price": "3 000 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/58/8a/eb/caption.jpg?w=1400&h=-1&s=1",
+        "date": "2025-03-25",
+        "like": "not like",
+        "rating": 4.2
+    },
+    {
+        "name": "Горнолыжная база Чункурчак",
+        "duration": "2 дня",
+        "price": "1 500 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/34/30/cc/photo3jpg.jpg?w=2000&h=-1&s=1",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.1
+    },
+    {
+        "name": "Пастбище Тоо-Ашуу",
+        "duration": "2 дня",
+        "price": "1 500 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/6d/5c/85/too-ashuu-pass-road-from.jpg?w=1400&h=-1&s=1",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.3
+    },
+    {
+        "name": "Горнолыжная база Тоо-Ашуу",
+        "duration": "2 дня",
+        "price": "1 500 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/6d/62/37/caption.jpg?w=1400&h=-1&s=1",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.7
+    },
+    {
+        "name": "Национальный парк Ала-Арча",
+        "duration": "2 дня",
+        "price": "1 500 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/30/fc/f9/the-mountains.jpg?w=1100&h=-1&s=1",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.7
+    },
+    {
+        "name": "Ущелье Бир-Булак",
+        "duration": "2 дня",
+        "price": "1 500 сом",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/7b/9f/91/an-early-portion-of-the.jpg?w=2000&h=-1&s=1",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.7
+    },
+    {
+        "name": "Пастбище Кара-Бак",
+        "duration": "7 дня",
+        "price": "12 500 сом",
+        "image": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/03/d7/2f.jpg",
+        "date": "2025-03-24",
+        "like": "with like",
+        "rating": 4.9
+    }
+]
